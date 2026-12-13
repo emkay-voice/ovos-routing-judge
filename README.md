@@ -87,6 +87,10 @@ vs `Name`, CamelCase in older releases vs snake_case, padatious
 each must get. When a core changes its signals, a case goes in there and every
 tool using the package gets the fix.
 
+## Questions and ideas
+
+Ask, share an idea or show what you made in [Emkay Dev](https://github.com/orgs/emkay-voice/discussions/categories/emkay-dev) in Emkay's discussions – reading needs no account. Something that doesn't work goes in this repo's [issues](https://github.com/emkay-voice/ovos-routing-judge/issues).
+
 ## License
 
 Apache-2.0
