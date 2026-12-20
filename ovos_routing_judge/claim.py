@@ -1,6 +1,6 @@
 """Folding one session's bus messages into a Claim: who took the utterance.
 
-Merged from the two judges this replaces (andlo/ovos-klondike-mercantile
+Merged from the two judges this replaces (emkay-voice/klondike
 scripts/compat/route.py and andlo/ovos-tui-client scripts.py, see
 ovos-klondike-mercantile#48): every signal either of them accepted.
 

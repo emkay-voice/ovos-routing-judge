@@ -9,13 +9,13 @@ the right skill. It is pure Python over the bus messages of **one session**:
 no messagebus connection, no UI, no store knowledge, no dependencies. So the
 same row gets the same verdict wherever it runs:
 
-- [ovos-klondike-mercantile](https://github.com/andlo/ovos-klondike-mercantile)'s
+- [ovos-klondike-mercantile](https://github.com/emkay-voice/klondike)'s
   CI, on an in-process MiniCroft;
 - [ovos-tui-client](https://github.com/andlo/ovos-tui-client)'s test runs
   (`ovos-tui --run`), on a live device over the messagebus.
 
 A failure in CI can then be reproduced on a device and judged the same way
-(andlo/ovos-klondike-mercantile#48).
+(emkay-voice/klondike#48).
 
 ## Use
 
